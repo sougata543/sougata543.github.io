@@ -12,7 +12,7 @@ photo_caption: Merlin Hermes from LOTM
 </style>
 ## About
 
-I am a first year PhD student at the [Indian Statistical Institute, Bangalore](https://www.isibang.ac.in/).
+I have been a PhD student at the [Indian Statistical Institute, Bangalore](https://www.isibang.ac.in/) since Autumn 2026.
 
 Previously I completed MMath from the
 [Indian Statistical Institute, Kolkata](https://www.isical.ac.in/), and my BSc in
@@ -22,4 +22,4 @@ Mathematics and Computer Science from the
 
 ## Contact
 
-- `rs_math2603[at]isibang[dot]ac[dot]in`
+`rs_math2603[at]isibang[dot]ac[dot]in`

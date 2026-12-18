@@ -12,7 +12,7 @@ title: Others
     max-width: 70vw;
     height: auto;
     pointer-events: none;
-    z-index: 0;
+    z-index: -1;
     opacity: 0.4;
     /* Light mode: Invert the black JPG to a white background with dark lines, then multiply to make the white transparent */
     filter: invert(1);
@@ -37,4 +37,4 @@ title: Others
 
 Reading novels and manga, watching films and anime, folding origami.
 
-<img class="spiral-bg" src="images/background_spiral.png" alt="" aria-hidden="true">
+<img class="spiral-bg" src="{{ '/images/background_spiral.png' | relative_url }}" alt="" aria-hidden="true">

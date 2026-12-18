@@ -6,6 +6,7 @@ photo_alt: The Fool
 photo_caption: The Fool (Klein) from LOTM
 ---
 
+{% if site.show_photos %}
 <style>
   /* Hides the graphic completely when the light theme is active */
   html.light .chant-graphic {
@@ -46,6 +47,7 @@ photo_caption: The Fool (Klein) from LOTM
   <text x="400" y="285" class="hermes-text">The King of Yellow and Black who wields good luck.</text>
   
 </svg>
+{% endif %}
 
 ## Things I like
 

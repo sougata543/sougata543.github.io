@@ -7,6 +7,9 @@ lang: en
 url: "https://sougata543.github.io"
 baseurl: ""
 
+# Decorative page artwork; set true to restore it.
+show_photos: false
+
 # ─── Navigation ─────────────────────────────────────────
 # Single source of truth for the header nav. Add a line here
 # and the link appears on every page.
