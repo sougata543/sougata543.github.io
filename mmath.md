@@ -3,8 +3,6 @@ title: Notes
 photo: images/FMAB.jpg
 ---
 
-## Academic Notes
-
 <ul class="notes-list">
 {% for note in site.data.notes %}
   <li>
