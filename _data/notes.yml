@@ -1,9 +1,13 @@
-- title: Representation Theory — Lecture Notes
+# Optional: fill description with text or Markdown. Empty descriptions are hidden.
+- title: Representation Theory
+  type: lecture
   file: /Archive/notes/repnth-notes.pdf
   instructor: Subhajit Jana
   instructor_url: https://sites.google.com/view/subhajit-jana/
+  description: ""
 - title: Full Symbols on Compact Lie Groups
   file: /Archive/notes/fullsym.pdf
+  description: ""
   #- title: Topics in Analytic Number Theory — Project
   #documents:
   #- title: Mid-Semester Report
@@ -14,8 +18,10 @@
   # file: /Archive/notes/midsem-presentation.pdf
 - title: Character Sums over Finite Fields
   file: /Archive/notes/hasse-w.pdf
+  description: ""
 - title: A Tauberian Theorem and Its Applications
   file: /Archive/notes/tauberian_revised.pdf
+  description: ""
   #- title: On Epstein’s Zeta-Function
   #file: /Archive/notes/epst.pdf
   #- title: Dirichlet’s Theorem on Arithmetic Progressions

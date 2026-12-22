@@ -3,11 +3,14 @@ title: Notes
 photo: images/FMAB.jpg
 ---
 
-<ul class="notes-list">
+## Notes
+
+<ul class="notes-list" style="list-style-type: disc;">
 {% for note in site.data.notes %}
-  <li>
+  {% unless note.type == 'lecture' %}
+  <li style="display: list-item;">
     {% if note.file %}
-      <a href="{{ note.file | relative_url | uri_escape }}">{{ note.title | escape }}</a>{% if note.instructor %} (Instructor: {% if note.instructor_url %}<a href="{{ note.instructor_url | escape }}">{{ note.instructor | escape }}</a>{% else %}{{ note.instructor | escape }}{% endif %}){% endif %}
+      <a href="{{ note.file | relative_url | uri_escape }}">{{ note.title | escape }}</a>
     {% else %}
       {{ note.title | escape }}
       <ul>
@@ -16,7 +19,26 @@ photo: images/FMAB.jpg
       {% endfor %}
       </ul>
     {% endif %}
+    {% if note.description and note.description != empty %}
+      <div class="note-description">{{ note.description | markdownify }}</div>
+    {% endif %}
   </li>
+  {% endunless %}
+{% endfor %}
+</ul>
+
+## Lecture Notes
+
+<ul class="notes-list" style="list-style-type: disc;">
+{% for note in site.data.notes %}
+  {% if note.type == 'lecture' %}
+  <li style="display: list-item;">
+    <a href="{{ note.file | relative_url | uri_escape }}">{{ note.title | escape }}</a>{% if note.instructor %} [{% if note.instructor_url %}<a href="{{ note.instructor_url | escape }}">{{ note.instructor | escape }}</a>{% else %}{{ note.instructor | escape }}{% endif %}]{% endif %}
+    {% if note.description and note.description != empty %}
+      <div class="note-description">{{ note.description | markdownify }}</div>
+    {% endif %}
+  </li>
+  {% endif %}
 {% endfor %}
 </ul>
 
