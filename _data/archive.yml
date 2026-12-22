@@ -11,18 +11,6 @@
     - Representation Theory
     - Lie Groups and Lie Algebras
 
-- label: Semester 3
-  path: sem3
-  year: "25"
-  courses:
-    - Probability Theory
-    - Differential Geometry
-    - Riemann Surfaces
-    - Modular Forms
-    - Fourier Analysis
-    - Commutative Algebra I
-    - Topology III
-
 - label: Semester 4
   path: sem4
   year: "26"
@@ -36,3 +24,15 @@
     - Advanced Functional Analysis
     - Teichmüller Theory
     - Commutative Algebra II
+
+- label: Semester 3
+  path: sem3
+  year: "25"
+  courses:
+    - Probability Theory
+    - Differential Geometry
+    - Riemann Surfaces
+    - Modular Forms
+    - Fourier Analysis
+    - Commutative Algebra I
+    - Topology III

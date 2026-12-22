@@ -70,8 +70,8 @@ main { min-width: 0; max-width: 680px; overflow-wrap: anywhere; }
 header { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; }
 header h1 { margin: 0; font-weight: 600; font-size: 1.1rem; color: var(--text); letter-spacing: -0.01em; line-height: 1.4; }
 /* Bengali name first; English name in parentheses. */
-.bengali { font-family: "Noto Serif Bengali", serif; font-weight: 400; font-size: 1.12em; color: var(--text); letter-spacing: normal; display: inline-block; }
-.english-name { font-weight: 400; font-size: 0.88em; color: var(--text-muted); letter-spacing: normal; display: inline-block; }
+header h1 .bengali,
+header h1 .english-name { font-family: "Lora", "Noto Serif Bengali", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; font-size: inherit; color: inherit; letter-spacing: normal; display: inline-block; }
 header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1.25rem; }
 header nav a { font-size: 0.88rem; font-weight: 400; color: var(--text-muted); text-decoration: none; transition: color 0.15s; }
 header nav a:hover { color: var(--accent); }
