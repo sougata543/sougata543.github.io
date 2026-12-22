@@ -69,7 +69,9 @@ main { min-width: 0; max-width: 680px; overflow-wrap: anywhere; }
 /* Compact header: name left, navigation and theme toggle right. */
 header { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 1.25rem; margin-bottom: 1.25rem; }
 header h1 { margin: 0; font-weight: 600; font-size: 1.1rem; color: var(--text); letter-spacing: -0.01em; line-height: 1.4; }
-.bengali { font-family: "Noto Serif Bengali", serif; font-weight: 400; font-size: 0.88em; color: var(--text-muted); margin-left: 0.4em; }
+/* Bengali name first; English name in parentheses. */
+.bengali { font-family: "Noto Serif Bengali", serif; font-weight: 400; font-size: 1.12em; color: var(--text); letter-spacing: normal; display: inline-block; }
+.english-name { font-weight: 400; font-size: 0.88em; color: var(--text-muted); letter-spacing: normal; display: inline-block; }
 header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1.25rem; }
 header nav a { font-size: 0.88rem; font-weight: 400; color: var(--text-muted); text-decoration: none; transition: color 0.15s; }
 header nav a:hover { color: var(--accent); }
