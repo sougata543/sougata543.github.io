@@ -33,7 +33,7 @@ photo: images/FMAB.jpg
 {% for note in site.data.notes %}
   {% if note.type == 'lecture' %}
   <li style="display: list-item;">
-    <a href="{{ note.file | relative_url | uri_escape }}">{{ note.title | escape }}</a>{% if note.instructor %} [{% if note.instructor_url %}<a href="{{ note.instructor_url | escape }}">{{ note.instructor | escape }}</a>{% else %}{{ note.instructor | escape }}{% endif %}]{% endif %}
+    <a href="{{ note.file | relative_url | uri_escape }}">{{ note.title | escape }}</a>
     {% if note.description and note.description != empty %}
       <div class="note-description">{{ note.description | markdownify }}</div>
     {% endif %}
