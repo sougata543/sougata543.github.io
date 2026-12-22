@@ -4,9 +4,7 @@
   file: /Archive/notes/repnth-notes.pdf
   description: >-
     These notes are based on the [Representation Theory](https://sites.google.com/view/subhajit-jana/teaching/representation-theory)
-    course taught by Subhajit Jana at ISI Bangalore in Autumn 2026.
-    Originally handwritten during lectures, they were subsequently transcribed into LaTeX with the assistance of ChatGPT.
-    Any errors are my own.
+    course taught by Subhajit Jana at ISI Bangalore in Autumn 2026. This is transcribed LaTeX from my handwritten notes during class. Any errors are my own.
 - title: Full Symbols on Compact Lie Groups
   file: /Archive/notes/fullsym.pdf
   description: ""
